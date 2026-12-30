@@ -1,0 +1,34 @@
+[
+  {
+    "id": "Yang2015",
+    "author": "Yuxiang Yang, Giulio Chiribella and Daniel Ebler",
+    "title": "Efficient Quantum Compression for Ensembles of Identically Prepared Mixed States",
+    "url": "https://arxiv.org/abs/1506.03542",
+    "role": "The discussion of pure states counts the dimension of the encoded system. The converse for covariant encoding in Theorem 3 adds preservation of total-spin magnitude by the decoder. Here the representation on m carriers is prescribed, while spin magnitude may change."
+  },
+  {
+    "id": "Bagan2001",
+    "author": "E. Bagan, M. Baig and R. Muñoz-Tapia",
+    "title": "Communicating a direction using spin states",
+    "url": "https://arxiv.org/abs/quant-ph/0106155",
+    "role": "Direction communication exploits multiple spin sectors to estimate a classical axis. In the present problem the sender has only the quantum sample and the receiver must return the entire product state. Estimating the axis first can lose global fidelity even with arbitrarily many signal spins."
+  },
+  {
+    "id": "Watrous2018",
+    "title": "The Theory of Quantum Information",
+    "author": "John Watrous",
+    "year": 2018,
+    "chapter": 2,
+    "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf"
+  },
+  {
+    "title": "Quantum-Gyroscope-Backaction",
+    "url": "https://github.com/GoGoKo699/Quantum-Gyroscope-Backaction",
+    "role": "uses the same coherent reference family to study disturbance during readout of another signal. Here no signal is read and the reference must cross a smaller physical register."
+  },
+  {
+    "title": "Quantum-Compression-Fluctuations",
+    "url": "https://github.com/GoGoKo699/Quantum-Compression-Fluctuations",
+    "role": "prices Bell-test success with a dimension bound and forward classical communication. Its input and communication resources differ from covariant spin storage."
+  }
+]

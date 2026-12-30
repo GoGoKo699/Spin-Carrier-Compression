@@ -1,0 +1,14 @@
+# Compressing a direction into physical spins
+
+How small can a spin memory be if its encoder and decoder must each respect rotations?
+
+For n identical unknown pure spins, the whole block can be recovered with vanishing error exactly when the number of physical spin halves in memory grows faster than √n. A covariant spin filter preserves enough of the directional fluctuations to reach this threshold. The memory carries the ordinary tensor rotation of its spins. There is no classical message or reference frame shared across the two operations. A decoder may exchange angular momentum with a local environment.
+
+- Story and worked regime — README.md
+- Precise theorem and assumptions — science/model.md
+- Construction, converse and mathematical dependencies — science/result.md
+- Literature and limits of comparison — references/README.md and references/sources.json
+- Study route — learning/BRIDGE.md and learning/MILESTONES.md
+- Reproduction — verification/README.md and verify.py
+
+The checks build the two-spin Casimir matrix and compare fidelity loss with the normalized commutator cost.
