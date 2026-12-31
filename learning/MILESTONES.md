@@ -73,3 +73,7 @@ Follow [the proof](../science/result.md) in the order below. Use [the finite che
 **M30 · Where is faithful compression possible?** Combine the bounds, monotonicity in carrier count and the large-memory check against the identity protocol.
 
 [Return to the question](../README.md)
+
+## Applying the final milestone to [decoding without the direction report](../science/direction-retention.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 7](https://cs.uwaterloo.ca/~watrous/TQI/TQI.7.pdf) (Cambridge, 2018) for unitary averaging and the symmetric subspace. Resolve the rotational sectors of a physical carrier and check which angular frequencies survive. Compare your calculation with the [finite check](../verification/check_direction_retention.py).
